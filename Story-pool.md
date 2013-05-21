@@ -1,1 +1,0 @@
-Here can you post your own stories.
