@@ -1,0 +1,1 @@
+For now see the [default story](https://github.com/Kyrremann/TagStory/blob/master/assets/defaultStory.json).
