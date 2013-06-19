@@ -1,4 +1,4 @@
-Following is a list of stories made so far, with a link to the [JSON-files](https://github.com/Kyrremann/TagStory/wiki/JSON).
+Following is a list of stories made so far, with a link to the [JSON-files](https://github.com/Kyrremann/TagStory/wiki/JSON). You can also [create](https://github.com/Kyrremann/TagStory/wiki/How-to:-Create-a-story) your own stories.
 
 Up to date
 * [Klima nettverket](https://github.com/Kyrremann/TagStory/blob/master/assets/0dd941f0-c943-11e2-8b8b-0800200c9a66.json)
