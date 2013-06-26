@@ -1,0 +1,1 @@
+In Tag Story there are three different tags.
