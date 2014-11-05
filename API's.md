@@ -1,4 +1,4 @@
-Since we've added a simple site for creating new stories, we also started working on an API for downloading stories from the internet.
+Since we've added a simple site for creating new stories, we also started working on an API for downloading stories from the internet. **Be aware that the URL's may change without further notice, as it is experimental development**
 
 For now you can only retrieve a JSON over stories that exists, but more will come.
 
