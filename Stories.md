@@ -1,4 +1,4 @@
-This page is outdated, for a list of stories, check out the [API]https://github.com/Kyrremann/TagStory/wiki/API) page
+This page is outdated, for a list of stories, check out the [API](https://github.com/Kyrremann/TagStory/wiki/API) page
 
 Following is a list of stories made so far, with a link to the [JSON-files](https://github.com/Kyrremann/TagStory/wiki/JSON). You can also [create](https://github.com/Kyrremann/TagStory/wiki/How-to:-Create-a-story) your own stories.
 
