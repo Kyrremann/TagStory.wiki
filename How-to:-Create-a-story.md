@@ -1,1 +1,2 @@
-For now see the [default story](https://github.com/Kyrremann/TagStory/blob/master/assets/defaultStory.json).
+For now see the [default story](https://github.com/Kyrremann/TagStory/blob/master/assets/defaultStory.json) in its JSON-format.
+Later, when the [Story Creator](https://github.com/Kyrremann/TagStory-StoryCreator) page is done, we will add a How-To video there.
