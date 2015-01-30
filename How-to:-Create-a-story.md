@@ -7,7 +7,7 @@ Underneath you can see an example of how a story with two tags looks like, and a
   "story": {
     "UUID": "string id",
     "author": "the name of the authors",
-    "editors": [ "will consist of a list of user id's that can edit the story, not yet implemented" ]
+    "editors": [ "will consist of a list of user id's that can edit the story, not yet implemented" ],
     "title": "the title of the story",
     "release_date": "the day for release",
     "agegroup": "can be a range or a number",
